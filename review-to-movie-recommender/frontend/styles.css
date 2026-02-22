@@ -57,6 +57,45 @@ textarea {
   resize: vertical;
 }
 
+input[type="text"] {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.review-label {
+  margin-top: 14px;
+}
+
+.dropdown {
+  margin-top: 6px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel);
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.dropdown.hidden {
+  display: none;
+}
+
+.dropdown-item {
+  padding: 10px 12px;
+  cursor: pointer;
+  border-bottom: 1px solid #eef3f8;
+}
+
+.dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.dropdown-item:hover {
+  background: #eef4ff;
+}
+
 button {
   margin-top: 12px;
   background: var(--primary);
@@ -95,14 +134,8 @@ button:disabled {
   margin: 0 0 8px;
 }
 
-.score {
-  display: inline-block;
-  font-size: 13px;
-  color: #0d5727;
-  background: #dff8e8;
-  border-radius: 999px;
-  padding: 4px 10px;
-  margin-bottom: 8px;
+.reason {
+  margin: 0;
 }
 
 @media (max-width: 700px) {
