@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Review-to-Movie Recommendation Engine</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Review-to-Movie Recommendation Engine</h1>
+      <p class="subtitle">Paste your review, and get top movie matches with explainable reasoning.</p>
+
+      <section class="input-panel">
+        <label for="reviewInput">Your Movie Review</label>
+        <textarea id="reviewInput" placeholder="Example: I love dark psychological thrillers with morally gray villains and slow-burn suspense."></textarea>
+        <button id="recommendBtn">Get Recommendations</button>
+      </section>
+
+      <section id="status" class="status"></section>
+      <section id="results" class="results"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
